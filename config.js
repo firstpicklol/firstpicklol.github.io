@@ -1,6 +1,6 @@
 // Troque aqui quando o endereço final existir. Tudo no site lê estes valores.
 window.FP = {
-  download: "https://github.com/firstpicklol/firstpicklol.github.io/releases/latest/download/FirstPick-Setup.exe",
+  download: "https://firstpicklol.github.io/FirstPick-Setup.exe",
   playStore: "https://play.google.com/store/apps/details?id=br.com.firstpick.app",
   instagram: "https://instagram.com/",
   email: "contato@example.com",
