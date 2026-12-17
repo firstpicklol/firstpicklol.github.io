@@ -64,3 +64,4 @@ footer a{color:var(--gold)}
 @media(max-width:900px){.hero .wrap,.feat,.steps{grid-template-columns:minmax(0,1fr)}.feat:nth-child(even) .shot{order:0}.stack{height:440px}nav .links a:not(.btn){display:none}.vids{grid-template-columns:minmax(0,1fr);max-width:340px;margin-left:auto;margin-right:auto}}
 @media(max-width:560px){.stack{height:360px}.btn.big{padding:18px 30px;font-size:17px}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+nav .links a.btn{color:#1b1407;font-weight:700;letter-spacing:.1em}nav .links a.btn:hover{color:#1b1407}
