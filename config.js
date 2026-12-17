@@ -3,7 +3,7 @@ window.FP = {
   download: "https://firstpicklol.github.io/FirstPick-Setup.exe",
   playStore: "https://play.google.com/store/apps/details?id=br.com.firstpick.app",
   instagram: "https://instagram.com/",
-  email: "contato@example.com",
+  email: "eng.lukasmartins@gmail.com",
   videoUrl: ""            // deixe vazio até o app estar na Play Store; depois cole o link do .mp4
 };
 document.addEventListener("DOMContentLoaded", () => {
